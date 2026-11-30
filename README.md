@@ -1,6 +1,6 @@
 <div align="center">
 
-![BREAKLAB Cover](https://github.com/BreakLabUniMinut/breaklab-gazette/raw/main/breaklab-cover.png)
+![BREAKLAB Cover](breaklab-cover.png)
 
 <br/>
 
@@ -59,7 +59,7 @@ Aquí no empezamos con una hoja en blanco. Empezamos con un **"Gemelo de Softwar
 <td align="center" width="33%">
 
 ### ⭐ Estrellas
-![Stars](https://img.shields.io/github/stars/BreakLabUniMinut/breaklab-gazette?style=for-the-badge&color=FF9500&logo=star&logoColor=white&labelColor=1a1a1a)
+![Stars](https://img.shields.io/github/stars/BreakLabUniMinut/BreakLabUniminut?style=for-the-badge&color=FF9500&logo=star&logoColor=white&labelColor=1a1a1a)
 
 *La comunidad nos respalda*
 
@@ -67,7 +67,7 @@ Aquí no empezamos con una hoja en blanco. Empezamos con un **"Gemelo de Softwar
 <td align="center" width="33%">
 
 ### 🍴 Forks
-![Forks](https://img.shields.io/github/forks/BreakLabUniMinut/breaklab-gazette?style=for-the-badge&color=5856D6&logo=git&logoColor=white&labelColor=1a1a1a)
+![Forks](https://img.shields.io/github/forks/BreakLabUniMinut/BreakLabUniminut?style=for-the-badge&color=5856D6&logo=git&logoColor=white&labelColor=1a1a1a)
 
 *El código se replica*
 
@@ -75,7 +75,7 @@ Aquí no empezamos con una hoja en blanco. Empezamos con un **"Gemelo de Softwar
 <td align="center" width="33%">
 
 ### 👁️ Observadores
-![Watchers](https://img.shields.io/github/watchers/BreakLabUniMinut/breaklab-gazette?style=for-the-badge&color=00D9FF&logo=eye&logoColor=white&labelColor=1a1a1a)
+![Watchers](https://img.shields.io/github/watchers/BreakLabUniMinut/BreakLabUniminut?style=for-the-badge&color=00D9FF&logo=eye&logoColor=white&labelColor=1a1a1a)
 
 *Ojos en el caos*
 
@@ -87,20 +87,20 @@ Aquí no empezamos con una hoja en blanco. Empezamos con un **"Gemelo de Softwar
 
 ### 🔥 Racha de Actividad
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BreakLabUniMinut&repo=breaklab-gazette&theme=dark&hide_border=true&stroke=2d3748&ring=00D9FF&fire=FF2D55&currStreakLabel=FF2D55&sideLabels=00D9FF&dates=f8fafc&background=0b0f19&currStreakNum=FF2D55&sideNums=00D9FF" alt="Streak" width="700px"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=BreakLabUniMinut&theme=dark&hide_border=true&stroke=2d3748&ring=00D9FF&fire=FF2D55&currStreakLabel=FF2D55&sideLabels=00D9FF&dates=f8fafc&background=0b0f19&currStreakNum=FF2D55&sideNums=00D9FF" alt="Streak" width="700px"/>
 
 <br/>
 
 ### 📈 Actividad del Último Año
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BreakLabUniMinut&repo=breaklab-gazette&theme=react-dark&bg_color=0b0f19&color=00D9FF&line=FF2D55&point=f8fafc&area=true&area_color=FF2D55&hide_border=true&custom_title=Contribuciones+al+Caos+Controlado" alt="Activity" width="900px"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=BreakLabUniMinut&repo=BreakLabUniminut&theme=react-dark&bg_color=0b0f19&color=00D9FF&line=FF2D55&point=f8fafc&area=true&area_color=FF2D55&hide_border=true&custom_title=Contribuciones+al+Caos+Controlado" alt="Activity" width="900px"/>
 
 <br/>
 
 ### 🏆 Estadísticas del Repositorio
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=BreakLabUniMinut&repo=breaklab-gazette&title_color=00D9FF&text_color=f8fafc&bg_color=0b0f19&border_color=2d3748&icon_color=FF2D55&show_icons=true" alt="Repo" width="500px"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BreakLabUniMinut&repo=breaklab-gazette&layout=compact&title_color=00D9FF&text_color=f8fafc&bg_color=0b0f19&border_color=2d3748&icon_color=FF2D55&hide_border=true" alt="Languages" width="400px"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=BreakLabUniMinut&repo=BreakLabUniminut&title_color=00D9FF&text_color=f8fafc&bg_color=0b0f19&border_color=2d3748&icon_color=FF2D55&show_icons=true" alt="Repo" width="500px"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BreakLabUniMinut&repo=BreakLabUniminut&layout=compact&title_color=00D9FF&text_color=f8fafc&bg_color=0b0f19&border_color=2d3748&icon_color=FF2D55&hide_border=true" alt="Languages" width="400px"/>
 
 </div>
 
@@ -320,7 +320,7 @@ Estamos en fase de reclutamiento activo para nuestra primera cohorte MVP.
 ### 🔗 Enlaces Oficiales
 
 [![Gaceta](https://img.shields.io/badge/📰_Gaceta_Oficial-Visitar-00D9FF?style=for-the-badge&labelColor=1a1a1a)](https://breaklab-gazette.vercel.app/)
-[![GitHub](https://img.shields.io/badge/💻_Repositorio-Ver_Código-FF2D55?style=for-the-badge&labelColor=1a1a1a)](https://github.com/BreakLabUniMinut/breaklab-gazette)
+[![GitHub](https://img.shields.io/badge/💻_Repositorio-Ver_Código-FF2D55?style=for-the-badge&labelColor=1a1a1a)](https://github.com/BreakLabUniMinut/BreakLabUniminut)
 [![Inscripción](https://img.shields.io/badge/✉️_Inscribirse-Únete_al_Caos-5856D6?style=for-the-badge&labelColor=1a1a1a)](mailto:coordinador@universidad.edu)
 
 <br/>
@@ -333,8 +333,8 @@ Estamos en fase de reclutamiento activo para nuestra primera cohorte MVP.
 
 <br/>
 
-![GitHub last commit](https://img.shields.io/github/last-commit/BreakLabUniMinut/breaklab-gazette?style=flat-square&color=94a3b8&logo=github&logoColor=white&labelColor=1a1a1a)
-![GitHub issues](https://img.shields.io/github/issues/BreakLabUniMinut/breaklab-gazette?style=flat-square&color=FF9500&logo=github&logoColor=white&labelColor=1a1a1a)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/BreakLabUniMinut/breaklab-gazette?style=flat-square&color=00D9FF&logo=github&logoColor=white&labelColor=1a1a1a)
+![GitHub last commit](https://img.shields.io/github/last-commit/BreakLabUniMinut/BreakLabUniminut?style=flat-square&color=94a3b8&logo=github&logoColor=white&labelColor=1a1a1a)
+![GitHub issues](https://img.shields.io/github/issues/BreakLabUniMinut/BreakLabUniminut?style=flat-square&color=FF9500&logo=github&logoColor=white&labelColor=1a1a1a)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/BreakLabUniMinut/BreakLabUniminut?style=flat-square&color=00D9FF&logo=github&logoColor=white&labelColor=1a1a1a)
 
 </div>
